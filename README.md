@@ -69,4 +69,4 @@ Collection of my mods for RimWorld
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SYRHarvestYield?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3253521389) | animals, yield, plants
+[![Image](https://img.shields.io/github/v/release/emipa606/SYRHarvestYield?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3253521389) | animals, plants, yield
